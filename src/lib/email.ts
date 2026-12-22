@@ -12,12 +12,14 @@ export async function sendConfirmationEmail(id: string, email: string) {
 
   const result = await resend.emails.send({
     from: "Vocallyx <hello@vocallyx.app>",
+    replyTo: "vocalyx1@gmail.com",
     to: email,
     subject: "You are on the Vocallyx waitlist",
     text: [
-      "Thanks for joining the Vocallyx waitlist.",
+      "Hi there,",
       "",
-      "We will email you when early access opens.",
+      "Thanks for joining the early-access list for Vocallyx.",
+      "You'll be among the first to know when we open doors, and we'll send a quick note before launch.",
       "",
       `Unsubscribe: ${unsubscribeUrl}`,
     ].join("\n"),
