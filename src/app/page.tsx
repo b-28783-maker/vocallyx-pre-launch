@@ -112,7 +112,20 @@ export default function Home() {
         </section>
 
         <footer className="site-footer">
-          <span>Vocallyx, vocallyx.app</span>
+          <span>
+            Vocallyx,{" "}
+            <a href="https://x.com/vocallyx" aria-label="Vocallyx on X">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                width="14"
+                height="14"
+                fill="currentColor"
+              >
+                <path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.64 7.58H.48l8.6-9.83L0 1.15h7.59l5.24 6.93zm-1.29 19.49h2.04L6.74 3.24H4.55z" />
+              </svg>
+            </a>
+          </span>
           <Link href="/privacy">Privacy</Link>
         </footer>
       </div>

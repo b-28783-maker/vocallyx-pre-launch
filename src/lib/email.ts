@@ -6,7 +6,7 @@ export async function sendConfirmationEmail(id: string, email: string) {
   if (!apiKey) throw new Error("RESEND_API_KEY is not configured");
 
   const resend = new Resend(apiKey);
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://vocallyx.app";
+  const baseUrl = process.env.SITE_URL ?? "https://vocallyx.app";
   const token = createUnsubscribeToken(id);
   const unsubscribeUrl = `${baseUrl}/api/unsubscribe?token=${encodeURIComponent(token)}`;
 
